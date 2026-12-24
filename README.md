@@ -1,16 +1,11 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=saveqn&label=Total%20Views&color=b700bf&style=flat" alt="Total Wiews" />
+  <br>
+  <img src="https://media.tenor.com/atsrEuZxjdMAAAAM/orange-juice-drinking.gif" width="300px" height="60px">
+  <br>
 
-<!--
-**Saveqn/Saveqn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ [![Steam](https://img.shields.io/badge/Steam-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Saveqn/)
+  [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/753276264961278002/)
+  [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/saveqn)
+  [![CS2 Config](https://img.shields.io/badge/CS2_Config-FF6B00?style=for-the-badge&logo=counterstrike&logoColor=white)](https://github.com/Saveqn/cs2cfg)
+</div>
